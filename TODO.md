@@ -1,7 +1,14 @@
 
 - DB設計
+ -- 外部からのアクセス
+- PlantUML
+  - Java
+  - graphviz
+  - poxdoc
+  - httpサーバ設定(read only web)
+  - SAMBA設定
 - django インストール
- - ● git remote側
- - ● git local 1号
- - git local 2号(private pc)
+  - ☑ git remote側
+  - ☑ git local 1号
+  - ☑ git local 2号(private pc)
 - ユーザー登録
