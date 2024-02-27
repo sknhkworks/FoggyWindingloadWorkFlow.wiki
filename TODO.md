@@ -2,13 +2,18 @@
 - DB設計
  -- 外部からのアクセス
 - PlantUML
-  - Java
-  - graphviz
+  - [x]Java
+  - [x]graphviz
   - poxdoc
-  - httpサーバ設定(read only web)
+  - [x]httpサーバ設定(read only web)
   - SAMBA設定
 - django インストール
-  - ☑ git remote側
-  - ☑ git local 1号
-  - ☑ git local 2号(private pc)
+  - [x]git remote側
+  - [x] git local 1号
+  - [x] git local 2号(private pc)
 - ユーザー登録
+
+ - マスタメンテ
+ - コード検索・設定
+  - Excelダウンロード（帳票用）
+  - Excel マスタメンテ
