@@ -12,6 +12,8 @@
   - [x] git local 1号
   - [x] git local 2号(private pc)
 - ユーザー登録
+- Django Model フィールド名
+    https://docs.djangoproject.com/en/4.1/ref/models/fields/#module-django.db.models.fields.related
 
  - マスタメンテ
  - コード検索・設定
