@@ -2,18 +2,18 @@
 - DB設計
  -- 外部からのアクセス
 - PlantUML
-  - [x]Java
-  - [x]graphviz
+  - [x] Java
+  - [x] graphviz
   - poxdoc
     - pu 抽出
     - pu 元md 生成
     - pu変換
     - 全体html変換
     - 全体変換
-  - [x]httpサーバ設定(read only web)
+  - [x] httpサーバ設定(read only web)
   - SAMBA設定
 - django インストール
-  - [x]git remote側
+  - [x] git remote側
   - [x] git local 1号
   - [x] git local 2号(private pc)
   - ユーザー登録
