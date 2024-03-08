@@ -5,10 +5,10 @@
   - [x] Java
   - [x] graphviz
   - poxdoc
-    - pu 抽出
-    - pu 元md 生成
-    - pu変換
-    - 全体html変換
+    - [x] pu 抽出
+    - [x] pu 元md 生成
+    - [x] pu変換
+    - [x] 全体html変換
     - 全体変換
   - [x] httpサーバ設定(read only web)
   - SAMBA設定
